@@ -1,7 +1,3 @@
-# Blaze
-
-Web-Frontend-Framework
-
 ## class hidden / visible
 
 zum Ein- und Ausblenden von Div-Containern bei unterschiedlichen Viewports.
